@@ -1,3 +1,4 @@
+#labels Phase-Deploy
 http://sciencetechnologyconsultants.com/openoffice.gif
 =Cài đặt vào !OpenOffice.org 2.3=
 
