@@ -4,7 +4,7 @@ http://sciencetechnologyconsultants.com/openoffice.gif
  * [http://vi.openoffice.org/about-downloads.html Tải về] bản xây dựng !OpenOffice.org 2.3 mới nhất (WINDOWS,LINUX,MAC).
 
  * [http://hunspell-spellcheck-vi.googlecode.com/files/PackVietnamese.zip Tải về] gói !DicOoo Tiếng Việt Ngoại Tuyến mới nhất
- * Mở chương trình Openoffice.org Writer (OpenOffice.org > Tập tin > Mở > Tài liệu văn bản), rồi chọn lệnh trình đơn *Tập tin > Trợ lý > Cài đặt từ điển mới*.
+ * Mở chương trình !Openoffice.org Writer (!OpenOffice.org > Tập tin > Mở > Tài liệu văn bản), rồi chọn lệnh trình đơn *Tập tin > Trợ lý > Cài đặt từ điển mới*.
 http://hunspell-spellcheck-vi.googlecode.com/files/dicooo.jpg
  * Chạy vĩ lệnh !DICOOO.
  * Thêm bản cài đặt gói ngôn ngữ ngoại tuyến. Chọn gói tiếng Việt ngoại tuyến đã tải về.
