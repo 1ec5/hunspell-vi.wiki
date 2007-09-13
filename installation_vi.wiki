@@ -1,7 +1,7 @@
 http://sciencetechnologyconsultants.com/openoffice.gif
-=Installation in OPENOFFICE 2.3=
+=Cài đặt vào !OpenOffice.org 2.3=
 
- * [http://vi.openoffice.org/about-downloads.html Tải về] bản xây dựng OpenOffice.org 2.3 mới nhất (WINDOWS,LINUX,MAC).
+ * [http://vi.openoffice.org/about-downloads.html Tải về] bản xây dựng !OpenOffice.org 2.3 mới nhất (WINDOWS,LINUX,MAC).
 
  * [http://hunspell-spellcheck-vi.googlecode.com/files/PackVietnamese.zip Tải về] gói DicOoo Tiếng Việt Ngoại Tuyến mới nhất
  * Mở chương trình Openoffice.org Writer (OpenOffice.org > Tập tin > Mở > Tài liệu văn bản), rồi chọn lệnh trình đơn *Tập tin > Trợ lý > Cài đặt từ điển mới*.
