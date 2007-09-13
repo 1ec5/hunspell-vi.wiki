@@ -1,39 +1,39 @@
 http://sciencetechnologyconsultants.com/openoffice.gif
 =Installation in OPENOFFICE 2.3=
 
- * *Download* the last Release candidate for Openoffice.org 2.3(WINDOWS,LINUX,MAC,etc) from [http://vi.openoffice.org/about-downloads.html here]. 
+ * [http://vi.openoffice.org/about-downloads.html Tải về] bản xây dựng OpenOffice.org 2.3 mới nhất (WINDOWS,LINUX,MAC).
 
- * *Download* our last Dicooo Vietnamese Offline Package from [http://hunspell-spellcheck-vi.googlecode.com/files/PackVietnamese.zip here]
- * Open Openoffice.org Writer, go to FILE...WIZARDS...INSTALL NEW DICTIONARIES...
+ * [http://hunspell-spellcheck-vi.googlecode.com/files/PackVietnamese.zip Tải về] gói DicOoo Tiếng Việt Ngoại Tuyến mới nhất
+ * Mở chương trình Openoffice.org Writer (OpenOffice.org > Tập tin > Mở > Tài liệu văn bản), rồi chọn lệnh trình đơn *Tập tin > Trợ lý > Cài đặt từ điển mới*.
 http://hunspell-spellcheck-vi.googlecode.com/files/dicooo.jpg
- * Run the DICOOO Macro.
- * Add an Offline language pack installation. Select the downloaded vietnamese offline package.
+ * Chạy vĩ lệnh DICOOO.
+ * Thêm bản cài đặt gói ngôn ngữ ngoại tuyến. Chọn gói tiếng Việt ngoại tuyến đã tải về.
 http://hunspell-spellcheck-vi.googlecode.com/files/dicooo2.jpg
- * Go to TOOLS...OPTIONS...LANGUAGE SETTINGS...LANGUAGES...WESTERN...select VIETNAMESE
+ * Chọn lệnh trình đơn (mở tùy thích) *Công cụ > Tùy chọn > Thiết lập Ngôn ngữ > Phương tây > tiếng Việt*
 http://hunspell-spellcheck-vi.googlecode.com/files/spell2.jpg
- * Now you can type Vietnamese and you'll have the wrong typed words red-underlined.
+ * Lúc bây giờ bạn có khả năng gõ tiếng Việt với từ bị gõ sai được gạch dưới bằng màu đỏ.
 http://hunspell-spellcheck-vi.googlecode.com/files/spell.jpg
 
-==Contact me==
-CAPISCUAS AT GMAIL DOT COM* if you want to help *to improve* the hunspell dictionary or substitution rules. 
-Also you can visit my [http://ivangarcia.org/blog/ blog] 
+==Liên lạc với tôi==
+CAPISCUAS AT GMAIL DOT COM* nếu bạn muốn giúp cải tiến từ điển Hunspell hay các quy tắc thay thế. 
+Cũng có thể thăm [http://ivangarcia.org/blog/ nhật ký Web của tôi]. 
 
-==Versions !ChangeLog==
+==Bản ghi thay đổi của phiên bản==
 {{{
-Version 1.2(TODO)
+Phiên bản 1.2 (Cần Làm)
 
- * Order by frequency the characters in the TRY statement http://lingucomponent.openoffice.org/affix.readme
- * Maybe take another bigger wordlist from Ho Ngoc Duc from here http://www.informatik.uni-leipzig.de/~duc/software/misc/wordlist.htm
+ * Sắp xếp theo tần số các ký tự trong câu lệnh TRY http://lingucomponent.openoffice.org/affix.readme
+ * Có nên lấy danh sách từ lớn hơn từ Hồ Ngọc Đức ?
+ http://www.informatik.uni-leipzig.de/~duc/software/misc/wordlist.htm
 
-Version 1.1 (2007-09-12)
+Phiên bản 1.1 (2007-09-12)
 
- * Added accent (a -> á , etc) sugerence rules in vi_VN.aff
- * Created a Dicoo Offline Language Package for Vietnamese Spell Checker
- * Files renamed to vi_VN.aff and vi_VN.dic
+ * Thêm vào vi_VN.aff các quy tắc thứ tự dấu phụ
+ * Tạo một gói ngôn ngữ DicOoo ngoại tuyến cho tính năng kiểm tra chính tả tiếng Việt
+ * Tên tập tin được thay đổi thành vi_VN.aff and vi_VN.dic
 
-Version 1.0 (2004-08-24)
+Phiên bản 1.0 (2004-08-24)
 
- * Original Aspell Dictionary from Hồ Ngọc Đức. http://www.informatik.uni-leipzig.de/~duc/
-
+ * Từ điển Aspell gốc thuộc về Hồ Ngọc Đức.
+ http://www.informatik.uni-leipzig.de/~duc/
 }}}
-
