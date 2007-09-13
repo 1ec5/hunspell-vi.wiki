@@ -6,7 +6,7 @@ http://sciencetechnologyconsultants.com/openoffice.gif
  * [http://hunspell-spellcheck-vi.googlecode.com/files/PackVietnamese.zip Tải về] gói !DicOoo Tiếng Việt Ngoại Tuyến mới nhất
  * Mở chương trình Openoffice.org Writer (!OpenOffice.org > Tập tin > Mở > Tài liệu văn bản), rồi chọn lệnh trình đơn *Tập tin > Trợ lý > Cài đặt từ điển mới*.
 http://hunspell-spellcheck-vi.googlecode.com/files/dicooo.jpg
- * Chạy vĩ lệnh !DICOOO.
+ * Chạy vĩ lệnh DICOOO.
  * Thêm bản cài đặt gói ngôn ngữ ngoại tuyến. Chọn gói tiếng Việt ngoại tuyến đã tải về.
 http://hunspell-spellcheck-vi.googlecode.com/files/dicooo2.jpg
  * Chọn lệnh trình đơn (mở tùy thích) *Công cụ > Tùy chọn > Thiết lập Ngôn ngữ > Phương tây > tiếng Việt*
@@ -16,6 +16,7 @@ http://hunspell-spellcheck-vi.googlecode.com/files/spell.jpg
 
 ==Liên lạc với tôi==
 CAPISCUAS AT GMAIL DOT COM* nếu bạn muốn giúp cải tiến từ điển Hunspell hay các quy tắc thay thế. 
+
 Cũng có thể thăm [http://ivangarcia.org/blog/ nhật ký Web của tôi]. 
 
 ==Bản ghi thay đổi của phiên bản==
