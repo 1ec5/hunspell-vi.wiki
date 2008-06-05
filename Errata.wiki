@@ -13,6 +13,6 @@ Please make sure you've considered the following before suggesting a new word:
   * We may have already included the word in our wordlists. Please check the links above before making a suggestion.
   * The spell checkers that use these dictionaries can only correct individual words, so please do not suggest a compound word like _gợi ý_, unless _gợi_ or _ý_ is missing.
   * Someone may have already suggested the word in the comments below, so please search this page before suggesting the word.
-  * If you are submitting a long list of words, you may find it more convenient to [http://code.google.com/p/hunspell-spellcheck-vi/issues/entry file a bug].
+  * If you are submitting a long list of words, you may find it more convenient to [http://code.google.com/p/hunspell-spellcheck-vi/issues/entry file a bug]. However, please be mindful of copyright: we can't accept lists of words taken directly from a paper dictionary or even another website, unless that website is licensed under the GPL (most aren't).
 
 Thanks for helping!
