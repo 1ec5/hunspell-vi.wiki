@@ -1,5 +1,5 @@
 #summary Giới thiệu về dự án.
-#labels Featured
+#labels Featured,Language-Vietnamese
 
 || Ngôn ngữ: [http://code.google.com/p/hunspell-spellcheck-vi/ English] | *Tiếng Việt* ||
 
