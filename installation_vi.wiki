@@ -1,4 +1,4 @@
-#labels Phase-Deploy
+#labels Phase-Deploy,Language-Vietnamese
 || Language: [installation_en English] | *Tiếng Việt* ||
 
 http://sciencetechnologyconsultants.com/openoffice.gif
