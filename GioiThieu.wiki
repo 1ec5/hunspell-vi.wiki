@@ -1,6 +1,8 @@
 #summary Giới thiệu về dự án.
 #labels Featured
 
+|| Languages: [http://code.google.com/p/hunspell-spellcheck-vi/ English] | *Tiếng Việt* ||
+
 =Bộ kiểm tra chính tả tiếng Việt=
 
 Chúng ta đang phát triển các bộ kiểm tra chính tả tiếng Việt, dùng phần mềm kiểm tra chính tả [http://hunspell.sourceforge.net/ Hunspell].
