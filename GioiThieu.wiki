@@ -1,0 +1,26 @@
+#summary Giới thiệu về dự án.
+#labels Featured
+
+=Bộ kiểm tra chính tả tiếng Việt=
+
+Chúng ta đang phát triển các bộ kiểm tra chính tả tiếng Việt, dùng phần mềm kiểm tra chính tả [http://hunspell.sourceforge.net/ Hunspell].
+
+==!OpenOffice.org==
+[http://vi.openoffice.org/ http://www.openoffice.org/branding/images/bannerlogo.png]
+
+Bộ kiểm tra chính tả tiếng Việt có sẵn cho các phiên bản 2._x_ của [http://vi.openoffice.org/ OpenOffice.org] (xem [installation_vi hướng dẫn cài đặt]).
+
+Bắt đầu từ phiên bản 3.0, !OpenOffice.org sẽ sử dụng các từ điển kiểm tra chính tả trong phần mở rộng `.oxt`. Chúng ta cần thêm người giúp chuẩn bị từ điển tiếng Việt này cho phiên bản 3.0 (xem [http://extensions.services.openoffice.org/taxonomy/term/88 các thí dụ]).
+
+== Firefox và Thunderbird ==
+
+[http://www.mozilla.com/firefox/ http://www.mozilla.org/images/feature-logos1.png][http://www.mozilla.com/thunderbird/ http://www.mozilla.org/images/feature-logos2.png]
+
+[http://notes.1ec5.org/ Nguyễn Xuân Minh] đã gói các từ điển kiểm tra chính tả tiếng Việt trong phần mở rộng hợp với Firefox và Thunderbird. Phần mở rộng cung cấp hai từ điển: một cái bỏ dấu kiểu mới (vd: _xoá_), còn cái kia bỏ dấu kiểu cũ (_xóa_).
+  * [https://addons.mozilla.org/en-US/firefox/addon/7479 Cài đặt] phiên bản mới nhất trong Firefox hoặc Thunderbird. Xin viết lời phê bình tại [https://addons.mozilla.org/en-US/firefox/addon/7479 trang của phần mở rộng].
+  * Tải xuống mã nguồn mới nhất từ kho Subversion và tạo ra tập tin `vi_dictionary.xpi` để cài đặt trong Firefox hoặc Thunderbird:
+{{{
+svn co http://hunspell-spellcheck-vi.googlecode.com/svn/trunk/ hunspell-spellcheck-vi
+cd firefox_thunderbird/
+./build.sh
+}}}
