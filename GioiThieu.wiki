@@ -1,7 +1,7 @@
 #summary Giới thiệu về dự án.
 #labels Featured
 
-|| Languages: [http://code.google.com/p/hunspell-spellcheck-vi/ English] | *Tiếng Việt* ||
+|| Ngôn ngữ: [http://code.google.com/p/hunspell-spellcheck-vi/ English] | *Tiếng Việt* ||
 
 =Bộ kiểm tra chính tả tiếng Việt=
 
