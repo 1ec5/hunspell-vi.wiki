@@ -1,13 +1,16 @@
-http://sciencetechnologyconsultants.com/openoffice.gif
-=Installation in OPENOFFICE 2.3=
+#labels Phase-Deploy
+|| Language: *English* | [installation_vi Tiếng Việt] ||
 
- * *Download* the last Release candidate for Openoffice.org 2.3(WINDOWS,LINUX,MAC,etc) from [http://vi.openoffice.org/about-downloads.html here]. 
+http://sciencetechnologyconsultants.com/openoffice.gif
+=Installation in !OpenOffice.org 2.3=
+
+ * *Download* the last release candidate for !OpenOffice.org 2.3(WINDOWS,LINUX,MAC,etc) from [http://vi.openoffice.org/about-downloads.html here]. 
 
  * *Download* our last Dicooo Vietnamese Offline Package from [http://hunspell-spellcheck-vi.googlecode.com/files/PackVietnamese.zip here]
  * Open Openoffice.org Writer, go to FILE...WIZARDS...INSTALL NEW DICTIONARIES...
 http://hunspell-spellcheck-vi.googlecode.com/files/dicooo.jpg
  * Run the DICOOO Macro.
- * Add an Offline language pack installation. Select the downloaded vietnamese offline package.
+ * Add an offline language pack installation. Select the downloaded Vietnamese offline package.
 http://hunspell-spellcheck-vi.googlecode.com/files/dicooo2.jpg
  * Go to TOOLS...OPTIONS...LANGUAGE SETTINGS...LANGUAGES...WESTERN...select VIETNAMESE
 http://hunspell-spellcheck-vi.googlecode.com/files/spell2.jpg
@@ -16,7 +19,7 @@ http://hunspell-spellcheck-vi.googlecode.com/files/spell.jpg
 
 ==Contact me==
 CAPISCUAS AT GMAIL DOT COM* if you want to help *to improve* the hunspell dictionary or substitution rules. 
-Also you can visit my [http://ivangarcia.org/blog/ blog] 
+Also you can visit my [http://ivangarcia.org/blog/ blog].
 
 ==Versions !ChangeLog==
 {{{
