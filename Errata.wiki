@@ -1,5 +1,5 @@
 #summary Suggest words to add or remove from the dictionaries.
-#labels Phase-Support,Featured
+#labels Phase-Support,Featured,Language-English
 
 = Introduction =
 
