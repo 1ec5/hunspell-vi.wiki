@@ -20,7 +20,7 @@ Bắt đầu từ phiên bản 3.0, !OpenOffice.org sẽ sử dụng các từ �
 
 [http://notes.1ec5.org/ Nguyễn Xuân Minh] đã gói các từ điển kiểm tra chính tả tiếng Việt trong phần mở rộng hợp với Firefox và Thunderbird, phiên bản 2.0 trở lên. Phần mở rộng cung cấp hai từ điển: một cái bỏ dấu kiểu mới (vd: _xoá_), còn cái kia bỏ dấu kiểu cũ (_xóa_).
   * [https://addons.mozilla.org/en-US/firefox/addon/7479 Cài đặt] phiên bản mới nhất trong Firefox hoặc Thunderbird. Xin viết lời phê bình tại [https://addons.mozilla.org/en-US/firefox/addon/7479 trang của phần mở rộng].
-  * Tải xuống mã nguồn mới nhất từ kho Subversion và tạo ra tập tin `vi_dictionary.xpi` để cài đặt trong Firefox hoặc Thunderbird:
+  * Hoặc tải xuống mã nguồn mới nhất từ kho Subversion và tạo ra tập tin `vi_dictionary.xpi` để cài đặt trong Firefox hoặc Thunderbird:
 {{{
 svn co http://hunspell-spellcheck-vi.googlecode.com/svn/trunk/ hunspell-spellcheck-vi
 cd firefox_thunderbird/
