@@ -1,7 +1,7 @@
 #summary Suggest words to add or remove from the dictionaries.
 #labels Phase-Support,Featured,Language-English
 
-|| Language: *English* | [Đính chính Tiếng Việt] ||
+|| Language: *English* | [DinhChinh Tiếng Việt] ||
 
 = Errata =
 
