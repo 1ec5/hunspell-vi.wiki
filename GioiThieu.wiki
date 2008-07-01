@@ -10,9 +10,8 @@ Chúng ta đang phát triển các bộ kiểm tra chính tả tiếng Việt, d
 ==!OpenOffice.org==
 [http://vi.openoffice.org/ http://www.openoffice.org/branding/images/bannerlogo.png]
 
-Bộ kiểm tra chính tả tiếng Việt có sẵn cho các phiên bản 2._x_ của [http://vi.openoffice.org/ OpenOffice.org] (xem [installation_vi hướng dẫn cài đặt]).
-
-Bắt đầu từ phiên bản 3.0, !OpenOffice.org sẽ sử dụng các từ điển kiểm tra chính tả trong phần mở rộng `.oxt`. Chúng ta cần thêm người giúp chuẩn bị từ điển tiếng Việt này cho phiên bản 3.0 (xem [http://extensions.services.openoffice.org/taxonomy/term/88 các thí dụ]).
+|| Phiên bản 2 || Phiên bản 3 ||
+|| [installation_vi hướng dẫn cài đặt] || [http://extensions.services.openoffice.org/node/918 phần mở rộng OXT] ||
 
 == Firefox và Thunderbird ==
 
