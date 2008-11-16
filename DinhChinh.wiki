@@ -7,7 +7,7 @@
 
 Có phải bộ kiểm tra chính tả thiếu một từ? Có phải một từ sai được gợi ý? Bạn không cần biết lập trình để giải quyết vấn đề. Xin hãy cho chúng tôi biết về vấn đề bằng cách nhắn tin vào cuối [Errata trang này]. Chúng tôi sẽ cố gắng tính gợi ý của các bạn vào những phiên bản sau của các từ điển kiểm tra chính tả !OpenOffice.org và Firefox/Thunderbird.
 
-Đối với các từ điển dành cho !OpenOffice.org, bạn có thể [http://code.google.com/p/hunspell-spellcheck-vi/downloads/detail?name=vi_VN.dic tải xuống danh sách từ hiện hành]. Bạn cũng có thể duyệt các danh sách từ dành cho Firefox và Thunderbird: [http://version.1ec5.org/vi_dictionary/trunk/dictionaries/vi-x-New.dic kiểu mới] và [http://version.1ec5.org/vi_dictionary/trunk/dictionaries/vi-x-Old.dic kiểu cũ].
+Đối với các từ điển dành cho !OpenOffice.org, bạn có thể [http://code.google.com/p/hunspell-spellcheck-vi/downloads/detail?name=vi_VN.dic tải xuống danh sách từ hiện hành]. Bạn cũng có thể duyệt các danh sách từ dành cho Firefox và Thunderbird: [http://code.google.com/p/hunspell-spellcheck-vi/source/browse/trunk/dictionaries/vi-x-New.dic kiểu mới] và [http://code.google.com/p/hunspell-spellcheck-vi/source/browse/trunk/dictionaries/vi-x-Old.dic kiểu cũ].
 
 = Trước khi nhắn tin =
 
