@@ -5,7 +5,7 @@
 
 =Bộ kiểm tra chính tả tiếng Việt=
 
-Chúng ta đang phát triển các bộ kiểm tra chính tả tiếng Việt, dùng phần mềm kiểm tra chính tả [http://hunspell.sourceforge.net/ Hunspell].
+Chúng tôi đang phát triển các bộ kiểm tra chính tả tiếng Việt, dùng phần mềm kiểm tra chính tả [http://hunspell.sourceforge.net/ Hunspell].
 
 ==!OpenOffice.org==
 [http://vi.openoffice.org/ http://www.openoffice.org/branding/images/bannerlogo.png]
