@@ -10,8 +10,8 @@ Chúng tôi đang phát triển các bộ kiểm tra chính tả tiếng Việt,
 ==!OpenOffice.org==
 [http://vi.openoffice.org/ http://www.openoffice.org/branding/images/bannerlogo.png]
 
-|| Phiên bản 2 || Phiên bản 3 ||
-|| [installation_vi hướng dẫn cài đặt] || [http://extensions.services.openoffice.org/node/918 phần mở rộng OXT] ||
+|| Phiên bản 2 || Phiên bản 3 / LibreOffice||
+|| [installation_vi hướng dẫn cài đặt] || [http://extensions.openoffice.org/en/project/Vietnamese_SpellChecker phần mở rộng OXT] ||
 
 == Firefox và Thunderbird ==
 
