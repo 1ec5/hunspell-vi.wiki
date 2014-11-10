@@ -1,28 +1,26 @@
-#labels Phase-Deploy,Language-English
-|| Language: *English* | [installation_vi Tiếng Việt] ||
+Language: **English** | [Tiếng Việt](Cài đặt)
 
-http://sciencetechnologyconsultants.com/openoffice.gif
-=Installation in !OpenOffice.org 2.3=
+# Installation in OpenOffice.org 2.3
 
- * *Download* the last release candidate for !OpenOffice.org 2.3(WINDOWS,LINUX,MAC,etc) from [http://vi.openoffice.org/about-downloads.html here]. 
+ * **Download** the last release candidate for OpenOffice.org 2.3(WINDOWS,LINUX,MAC,etc) from [here](http://vi.openoffice.org/about-downloads.html).
 
- * *Download* our last Dicooo Vietnamese Offline Package from [http://hunspell-spellcheck-vi.googlecode.com/files/PackVietnamese.zip here]
+ * **Download** our last Dicooo Vietnamese Offline Package from [here](http://hunspell-spellcheck-vi.googlecode.com/files/PackVietnamese.zip)
  * Open Openoffice.org Writer, go to FILE...WIZARDS...INSTALL NEW DICTIONARIES...
-http://hunspell-spellcheck-vi.googlecode.com/files/dicooo.jpg
+![dicooo](dicooo.jpg)
  * Run the DICOOO Macro.
  * Add an offline language pack installation. Select the downloaded Vietnamese offline package.
-http://hunspell-spellcheck-vi.googlecode.com/files/dicooo2.jpg
+![dicooo2](dicooo2.jpg)
  * Go to TOOLS...OPTIONS...LANGUAGE SETTINGS...LANGUAGES...WESTERN...select VIETNAMESE
-http://hunspell-spellcheck-vi.googlecode.com/files/spell2.jpg
+![spell2](spell2.jpg)
  * Now you can type Vietnamese and you'll have the wrong typed words red-underlined.
-http://hunspell-spellcheck-vi.googlecode.com/files/spell.jpg
+![spell](spell.jpg)
 
-==Contact me==
-CAPISCUAS AT GMAIL DOT COM* if you want to help *to improve* the hunspell dictionary or substitution rules. 
-Also you can visit my [http://ivangarcia.org/blog/ blog].
+## Contact me
+CAPISCUAS AT GMAIL DOT COM* if you want to help **to improve** the hunspell dictionary or substitution rules. 
+Also you can visit my [blog](http://ivangarcia.org/blog/).
 
-==Versions !ChangeLog==
-{{{
+## Versions ChangeLog
+```
 Version 1.2(TODO)
 
  * Order by frequency the characters in the TRY statement http://lingucomponent.openoffice.org/affix.readme
@@ -38,4 +36,4 @@ Version 1.0 (2004-08-24)
 
  * Original Aspell Dictionary from Hồ Ngọc Đức. http://www.informatik.uni-leipzig.de/~duc/
 
-}}}
+```
