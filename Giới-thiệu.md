@@ -14,7 +14,7 @@ Chúng tôi đang phát triển các bộ kiểm tra chính tả tiếng Việt,
 ## Firefox và Thunderbird
 
 Các từ điển kiểm tra chính tả tiếng Việt cũng được gói vào phần mở rộng hợp với Firefox và Thunderbird, phiên bản 2.0 trở lên. Phần mở rộng cung cấp hai từ điển: một cái bỏ dấu kiểu mới (vd: _xoá_), còn cái kia bỏ dấu kiểu cũ (_xóa_).
-  * [Cài đặt](https://addons.mozilla.org/vi/firefox/addon/vietnamese-dictionary/versions/) phiên bản mới nhất trong Firefox hoặc Thunderbird. Xin viết lời phê bình tại [trang của phần mở rộng](https://addons.mozilla.org/vi/firefox/addon/vietnamese-dictionary/).
+  * [Cài đặt](https://addons.mozilla.org/vi/firefox/addon/vietnamese-dictionary/versions/?src=external-github-wiki) phiên bản mới nhất trong Firefox hoặc Thunderbird. Xin viết lời phê bình tại [trang của phần mở rộng](https://addons.mozilla.org/vi/firefox/addon/vietnamese-dictionary/?src=external-github-wiki).
   * Hoặc tải xuống mã nguồn mới nhất từ kho Subversion và tạo ra tập tin `vi_dictionary.xpi` để cài đặt trong Firefox hoặc Thunderbird:
 ```
 git clone https://github.com/1ec5/hunspell-vi.git
