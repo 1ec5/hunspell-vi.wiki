@@ -9,7 +9,7 @@ Chúng tôi đang phát triển các bộ kiểm tra chính tả tiếng Việt,
 
 | Phiên bản 2 | Phiên bản 3 / LibreOffice |
 |-------------|---------------------------|
-| [hướng dẫn cài đặt](Cài đặt) | [phần mở rộng OXT](http://extensions.openoffice.org/en/project/Vietnamese_SpellChecker) |
+| [hướng dẫn cài đặt](Cài-đặt) | [phần mở rộng OXT](http://extensions.openoffice.org/en/project/Vietnamese_SpellChecker) |
 
 ## Firefox và Thunderbird
 
