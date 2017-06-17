@@ -1,4 +1,4 @@
-Language: **English** | [Tiếng Việt](Giới thiệu)
+Language: **English** | [Tiếng Việt](Giới-thiệu)
 
 # Vietnamese Spell Checker
 
