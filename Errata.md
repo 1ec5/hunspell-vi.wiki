@@ -1,4 +1,4 @@
-Language: **English** | [Tiếng Việt](Đính chính)
+Language: **English** | [Tiếng Việt](Đính-chính)
 
 Is the spell checker missing a word? Is a misspelled word suggested as a correction? You don’t need to be a skilled programmer to get the problem fixed. Please let us know what’s going on by submitting a comment at the bottom of this page. We’ll try to incorporate suggestions in future releases of the OpenOffice.org and Firefox/Thunderbird spell checking dictionaries.
 
