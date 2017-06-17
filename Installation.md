@@ -1,4 +1,4 @@
-Language: **English** | [Tiếng Việt](Cài đặt)
+Language: **English** | [Tiếng Việt](Cài-đặt)
 
 # Installation in OpenOffice.org 2.3
 
